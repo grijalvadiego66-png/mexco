@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Que Viva Mexico!!</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-mx">MX</span>
+        <span class="logo-text">MÉXICO</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#gastronomia">Gastronomía</a></li>
+        <li><a href="#turismo">Turismo</a></li>
+        <li><a href="#tradiciones">Tradiciones</a></li>
+        <li><a href="#datos">Datos</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+ 
+  <header class="hero">
+    <div class="hero-media">
+      <img src="img/image1.png" alt="Vista aérea de México" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">19° 25′ N · 99° 7′ W</p>
+      <h1 class="hero-title reveal-up">
+        <span>TIERRA</span>
+        <span class="accent-text">VIVA</span>
+      </h1>
+      <p class="hero-sub reveal-up">
+        Más de 3,000 años de historia, 35 sitios del Patrimonio Mundial 
+        y la gastronomía reconocida por la UNESCO.
+      </p>
+      <a href="#historia" class="hero-cta reveal-up">Descubrir México</a>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </header>
+
+  <div class="stats-bar">
+    <div class="stat"><strong>128M</strong><span>habitantes</span></div>
+    <div class="stat"><strong>32</strong><span>estados</span></div>
+    <div class="stat"><strong>68</strong><span>lenguas indígenas</span></div>
+    <div class="stat"><strong>#10</strong><span>economía mundial</span></div>
+    <div class="stat"><strong>35</strong><span>Patrimonios UNESCO</span></div>
+  </div>
+
+  <section id="historia" class="section">
+    <div class="section-label">01 · Historia</div>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Una historia <em>milenaria</em></h2>
+        <p class="section-desc">
+          México es cuna de civilizaciones que moldearon el mundo. 
+          Desde los olmecas hasta la independencia, cada época dejó 
+          su huella en piedra, arte y tradición oral.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal-left">
+          <div class="tl-img-wrap">
+            <img src="img/image2.png" alt="Pirámide Maya" />
+          </div>
+          <div class="tl-body">
+            <span class="tl-date">2000 a.C. – 900 d.C.</span>
+            <h3>Civilización Maya</h3>
+            <p>
+              Los mayas desarrollaron uno de los sistemas de escritura 
+              más complejos de América, un calendario de extraordinaria 
+              precisión astronómica y ciudades como Chichén Itzá, 
+              Palenque y Uxmal que hoy siguen asombrando al mundo.
+            </p>
+          </div>
+        </div>
+
+        <div class="tl-item tl-reverse reveal-right">
+          <div class="tl-img-wrap">
+            <img src="img/image3.png" alt="Tenochtitlán Azteca" />
+          </div>
+          <div class="tl-body">
+            <span class="tl-date">1325 – 1521 d.C.</span>
+            <h3>Imperio Azteca</h3>
+            <p>
+              Tenochtitlán, fundada sobre un lago, fue una de las 
+              ciudades más grandes del mundo en su época con más de 
+              200,000 habitantes. Los aztecas crearon un sofisticado 
+              sistema político, agrícola y artístico.
+            </p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal-left">
+          <div class="tl-img-wrap">
+            <img src="img/image4.png" alt="Época Colonial" />
+          </div>
+          <div class="tl-body">
+            <span class="tl-date">1521 – 1810</span>
+            <h3>Época Colonial</h3>
+            <p>
+              Tres siglos de dominio español forjaron una nación 
+              mestiza única. La arquitectura barroca novohispana, 
+              las misiones franciscanas y el sincretismo religioso 
+              dieron forma al México que conocemos hoy.
+            </p>
+          </div>
+        </div>
+
+        <div class="tl-item tl-reverse reveal-right">
+          <div class="tl-img-wrap">
+            <img src="img/image5.png" alt="Independencia de México" />
+          </div>
+          <div class="tl-body">
+            <span class="tl-date">16 Sep. 1810</span>
+            <h3>Independencia</h3>
+            <p>
+              El cura Miguel Hidalgo lanzó el Grito de Independencia 
+              en Dolores, Guanajuato. Once años después, México 
+              emergió como nación libre, heredera de dos mundos.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gastronomia" class="section section-dark">
+    <div class="section-label light">02 · Gastronomía</div>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title light">Sabores que son <em>patrimonio</em></h2>
+        <p class="section-desc light">
+          En 2010, la gastronomía mexicana fue inscrita en la Lista 
+          del Patrimonio Cultural Inmaterial de la UNESCO. 
+          No es comida: es identidad.
+        </p>
+      </div>
+
+      <div class="food-grid">
+        <div class="food-card reveal-up" style="--delay:0s">
+          <div class="food-img-wrap">
+            <img src="img/image6.png" alt="Tacos mexicanos" />
+            <span class="food-tag">Clásico</span>
+          </div>
+          <div class="food-info">
+            <h3>Tacos</h3>
+            <p>Del pastor, de carnitas, de barbacoa o de canasta — 
+            el taco es el lenguaje universal de México. Cada región 
+            tiene su versión y su tortilla.</p>
+          </div>
+        </div>
+
+        <div class="food-card reveal-up" style="--delay:0.1s">
+          <div class="food-img-wrap">
+            <img src="img/image7.png" alt="Mole poblano" />
+            <span class="food-tag">Patrimonio</span>
+          </div>
+          <div class="food-info">
+            <h3>Mole Poblano</h3>
+            <p>Más de 30 ingredientes, entre ellos chile, chocolate 
+            y especias, se funden en la salsa más compleja y 
+            celebrada de la cocina mexicana.</p>
+          </div>
+        </div>
+
+        <div class="food-card reveal-up" style="--delay:0.2s">
+          <div class="food-img-wrap">
+            <img src="img/image8.png" alt="Pozole mexicano" />
+            <span class="food-tag">Ancestral</span>
+          </div>
+          <div class="food-info">
+            <h3>Pozole</h3>
+            <p>Caldo de maíz cacahuazintle con carne, originario 
+            de rituales prehispánicos. Hoy es el platillo de 
+            celebración por excelencia en todo el país.</p>
+          </div>
+        </div>
+
+        <div class="food-card reveal-up" style="--delay:0.3s">
+          <div class="food-img-wrap">
+            <img src="img/image9.png" alt="Chiles en nogada" />
+            <span class="food-tag">Temporada</span>
+          </div>
+          <div class="food-info">
+            <h3>Chiles en Nogada</h3>
+            <p>Verde del chile, blanco de la nogada y rojo de la 
+            granada: los colores de la bandera en el plato más 
+            patriótico de la cocina poblana.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="turismo" class="section">
+    <div class="section-label">03 · Turismo</div>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Destinos que <em>enamoran</em></h2>
+        <p class="section-desc">
+          De las playas del Pacífico al corazón de la selva maya, 
+          México concentra más diversidad de paisajes que cualquier 
+          otro país de América Latina.
+        </p>
+      </div>
+
+      <div class="destinations">
+        <div class="dest-main reveal-up">
+          <img src="img/image10.png" alt="Ciudad de México" />
+          <div class="dest-overlay">
+            <span class="dest-region">Centro</span>
+            <h3>Ciudad de México</h3>
+            <p>La megalópolis latinoamericana: museos world-class, 
+            gastronomía de vanguardia y barrios con más galerías 
+            de arte por km² que Nueva York.</p>
+          </div>
+        </div>
+
+        <div class="dest-grid">
+          <div class="dest-small reveal-up" style="--delay:0.1s">
+            <img src="img/image11.png" alt="Cancún y el Caribe" />
+            <div class="dest-overlay">
+              <span class="dest-region">Caribe</span>
+              <h3>Riviera Maya</h3>
+              <p>Arrecifes de coral, cenotes y ruinas mayas 
+              a orillas del Mar Caribe.</p>
+            </div>
+          </div>
+          <div class="dest-small reveal-up" style="--delay:0.2s">
+            <img src="img/image12.png" alt="Oaxaca colonial" />
+            <div class="dest-overlay">
+              <span class="dest-region">Sur</span>
+              <h3>Oaxaca</h3>
+              <p>Mezcal, Monte Albán, tejidos zapotecos 
+              y la noche de los rábanos.</p>
+            </div>
+          </div>
+          <div class="dest-small reveal-up" style="--delay:0.3s">
+            <img src="img/image13.png" alt="Guanajuato colorido" />
+            <div class="dest-overlay">
+              <span class="dest-region">Bajío</span>
+              <h3>Guanajuato</h3>
+              <p>Callejones de colores, el Festival Cervantino 
+              y la historia de la Independencia.</p>
+            </div>
+          </div>
+          <div class="dest-small reveal-up" style="--delay:0.4s">
+            <img src="img/image14.png" alt="Baja California" />
+            <div class="dest-overlay">
+              <span class="dest-region">Norte</span>
+              <h3>Baja California</h3>
+              <p>Avistamiento de ballenas, vino de clase mundial 
+              y acantilados del Pacífico.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tradiciones" class="section section-warm">
+    <div class="section-label">04 · Tradiciones</div>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Celebrar es <em>recordar</em></h2>
+        <p class="section-desc">
+          Las tradiciones mexicanas son puentes entre el pasado y 
+          el presente. Muchas siguen vivas porque nunca dejaron 
+          de tener sentido.
+        </p>
+      </div>
+
+      <div class="traditions-grid">
+        <div class="tradition-card reveal-up" style="--delay:0s">
+          <div class="tradition-icon">💀</div>
+          <h3>Día de Muertos</h3>
+          <p>
+            Cada 1 y 2 de noviembre, los mexicanos construyen 
+            ofrendas con flores de cempasúchil, pan de muerto y 
+            fotografías para recibir a sus difuntos. Patrimonio 
+            Inmaterial de la Humanidad desde 2008.
+          </p>
+        </div>
+        <div class="tradition-card reveal-up" style="--delay:0.1s">
+          <div class="tradition-icon">🎆</div>
+          <h3>Grito de Independencia</h3>
+          <p>
+            Cada 15 de septiembre, el presidente da el Grito desde 
+            el Palacio Nacional ante millones de personas en el 
+            Zócalo. La nación entera repite el ritual en plazas 
+            de los 32 estados.
+          </p>
+        </div>
+        <div class="tradition-card reveal-up" style="--delay:0.2s">
+          <div class="tradition-icon">🎨</div>
+          <h3>Artesanías</h3>
+          <p>
+            Talavera de Puebla, alebrijes oaxaqueños, huipiles 
+            bordados de Chiapas y barro negro de San Bartolo 
+            Coyotepec: México tiene la mayor diversidad artesanal 
+            de América Latina.
+          </p>
+        </div>
+        <div class="tradition-card reveal-up" style="--delay:0.3s">
+          <div class="tradition-icon">🌮</div>
+          <h3>La Milpa</h3>
+          <p>
+            El sistema agrícola de maíz, frijol y calabaza lleva 
+            más de 4,000 años alimentando a Mesoamérica. Es la 
+            base de la alimentación mexicana y un símbolo de 
+            soberanía alimentaria.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="datos" class="section section-dark">
+    <div class="section-label light">05 · México en Cifras</div>
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title light">Un país de <em>récords</em></h2>
+      </div>
+      <div class="big-stats">
+        <div class="big-stat reveal-up" style="--delay:0s">
+          <span class="big-num" data-target="35">0</span>
+          <span class="big-label">Sitios Patrimonio UNESCO</span>
+        </div>
+        <div class="big-stat reveal-up" style="--delay:0.15s">
+          <span class="big-num" data-target="68">0</span>
+          <span class="big-label">Lenguas indígenas vivas</span>
+        </div>
+        <div class="big-stat reveal-up" style="--delay:0.3s">
+          <span class="big-num" data-target="2">0</span>
+          <span class="big-label">Millones de turistas / año</span>
+          <span class="big-sub">≈ 2 · 10<sup>7</sup></span>
+        </div>
+        <div class="big-stat reveal-up" style="--delay:0.45s">
+          <span class="big-num" data-target="1964">0</span>
+          <span class="big-label">Km de litoral en el Pacífico</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">MÉXICO</div>
+      <p>© 2025 · Sitio educativo sobre la cultura mexicana</p>
+      <nav class="footer-nav">
+        <a href="#historia">Historia</a>
+        <a href="#gastronomia">Gastronomía</a>
+        <a href="#turismo">Turismo</a>
+        <a href="#tradiciones">Tradiciones</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
